@@ -9,7 +9,7 @@ It uses sqlite3 and read-excel-file to create in memory database from excel file
 ### Example of how to use this module:
 
 ```javascript
-let fillo = require('fillo').default;
+let fillo = require('fillo-js').default;
 let f = new fillo('./test.xlsx');
 f.init(function() {
     f.query('select * from test')
